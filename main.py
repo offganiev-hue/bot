@@ -95,6 +95,11 @@ async def view_vac(message: Message,state: FSMContext):
     await message.answer('Vacancies:',reply_markup=InlineKeyboardMarkup(inline_keyboard=buttons))
 
 
+
+@dp.message(F.text == "📄 My applications")
+async def s_vacancy(message: Message,state: FSMContext):
+
+    await message.answer("sory i dont create this opshen")
 async def main():
     await connect()
     await create_tables()
