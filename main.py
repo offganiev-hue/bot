@@ -59,9 +59,6 @@ async def add_company(message: Message,state: FSMContext):
 async def add_salary(message: Message,state: FSMContext):
     try:
         salary = float(message.text)
-        if not 0 < salary < 100000000:
-            await message.answer("enter valid salary:")
-            return
 
         await state.update_data(salary=salary)
         data = await state.get_data()
